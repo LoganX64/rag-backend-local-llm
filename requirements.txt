@@ -1,0 +1,38 @@
+# ✅ FastAPI & Core
+fastapi
+uvicorn
+python-dotenv
+
+# ✅ Auth
+requests
+requests-oauthlib
+python-jose[cryptography]
+
+# ✅ Database (PostgreSQL)
+sqlalchemy
+psycopg2-binary
+
+# ✅ NLP / LLM / Embeddings
+faiss-cpu
+accelerate
+sentencepiece
+transformers==4.38.2
+sentence-transformers==2.2.2
+torch==2.1.0
+numpy==1.24.4
+huggingface_hub==0.20.3
+accelerate==0.26.1
+
+
+# ✅ File Handling
+PyMuPDF             # PDF parsing
+python-docx         # DOCX parsing
+aiofiles            # Async file upload support
+python-multipart    # Needed by FastAPI for form/file uploads
+
+# ✅ Scheduled Cleanup
+apscheduler         # Auto-delete user folders
+
+# ✅ Utils (Optional)
+tqdm
+google-auth
